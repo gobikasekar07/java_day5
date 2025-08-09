@@ -1,0 +1,35 @@
+Arrays
+int arr[10];
+int *arr=(int *)malloc(sizeof(int));
+int[] arr=new int[size];
+float[] arr=new int[size];
+Student[] sarr=new Student[size];
+
+int[] arr={1,2,3,4,5};
+Types
+1.1D Arrays
+2.2D Arrays -> int [][] mat =new int[row][col];
+3.Multi dim Arrays
+ 3D arrays -> int [][][] arr=new int[no of 2D][rows][cols];
+ 4D arrays
+ int[][][][]-> arr=new int[no of 3D][no of 2D][rows][cols];
+
+ # Juspay-> create 6D array and manipulate data inside it
+4.Jagged Array 
+For each row we can assign our own size
+int [][] mat=new int[4][];
+mat[0]=new int[5];
+mat[1]=new int[2];
+mat[2]=new int[3];
+
+TASK:
+Create a music player which conatains two classes Songs and Playlist.
+Create song class with two parameters strings title and int length.
+Create playlist class which contains name of the playlist and no of songs in the Playlist and no of songs in the playlist
+Create appropriate constructors ,getters,setters and override the tostrings methods
+From main class first create n number of songs and display the same
+Then create n number of playlist  and fill their details
+No of songs in the playlist should not not exceed the total number of songs
+
+
+
